@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LifeSaver Blood Bank</title>
+</head>
+<body bgcolor="#fff5f5" text="#333333">
+
+    <header>
+        <table width="100%" bgcolor="#b30000" cellpadding="15">
+            <tr>
+                <td>
+                    <font color="white" size="6"><b>🩸 LifeSaver Blood Bank</b></font><br>
+                    <font color="#ffcccc" size="3">Donate Blood, Save a Life</font>
+                </td>
+                <td align="right">
+                    <nav>
+                        <font size="4">
+                            <a href="#home"><font color="white"><b>Home</b></font></a> &nbsp;|&nbsp;
+                            <a href="#register"><font color="white"><b>Register as Donor</b></font></a> &nbsp;|&nbsp;
+                            <a href="#request"><font color="white"><b>Request Blood</b></font></a>
+                        </font>
+                    </nav>
+                </td>
+            </tr>
+        </table>
+    </header>
+
+    <br>
+
+    <div id="home">
+    <!-- Urgent Notice Marquee -->
+    <marquee bgcolor="#ffcccc" behavior="scroll" direction="left">
+        <font color="#990000" size="4"><b>URGENT: O-Negative and B-Positive blood units needed immediately at City Hospital! Contact: +91-9876543210</b></font>
+    </marquee>
+    <br><br>
+    <main>
+        <table width="85%" align="center" bgcolor="white" cellpadding="20" border="1" bordercolor="#dddddd">
+            <tr>
+                <td>
+                    <h2><font color="#b30000">Welcome to LifeSaver Blood Donation Portal</font></h2>
+                    <p>Every two seconds, someone needs blood. Your single donation can save up to three lives. Use this portal to register yourself as a voluntary blood donor or request blood in case of an emergency.</p>
+                    
+                    <h3><font color="#b30000">Blood Compatibility Chart</font></h3>
+                    <table width="100%" border="1" cellpadding="10" cellspacing="0" bordercolor="#b30000">
+                        <tr bgcolor="#b30000">
+                            <th><font color="white">Blood Type</font></th>
+                            <th><font color="white">Can Donate To</font></th>
+                            <th><font color="white">Can Receive From</font></th>
+                        </tr>
+                        <tr align="center">
+                            <td><b>A+</b></td>
+                            <td>A+, AB+</td>
+                            <td>A+, A-, O+, O-</td>
+                        </tr>
+                        <tr align="center" bgcolor="#f9f9f9">
+                            <td><b>O+</b></td>
+                            <td>O+, A+, B+, AB+</td>
+                            <td>O+, O-</td>
+                        </tr>
+                        <tr align="center">
+                            <td><b>B+</b></td>
+                            <td>B+, AB+</td>
+                            <td>B+, B-, O+, O-</td>
+                        </tr>
+                        <tr align="center" bgcolor="#f9f9f9">
+                            <td><b>AB+</b></td>
+                            <td>AB+ Only</td>
+                            <td>All Blood Types (Universal Recipient)</td>
+                        </tr>
+                        <tr align="center">
+                            <td><b>O-</b></td>
+                            <td>All Blood Types (Universal Donor)</td>
+                            <td>O- Only</td>
+                        </tr>
+                    </table>
+
+                    <br>
+                    <h3><font color="#b30000">Eligibility Criteria to Donate</font></h3>
+                    <ul>
+                        <li><b>Age:</b> Between 18 and 65 years old.</li>
+                        <li><b>Weight:</b> At least 50 kg (110 lbs).</li>
+                        <li><b>Health:</b> Must be in good general health with no cold, flu, or active infections.</li>
+                        <li><b>Interval:</b> At least 3 months (90 days) since your last whole blood donation.</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+    </main>
+    </div>
+
+    <div id="register">
+    <main>
+        <table width="60%" align="center" bgcolor="white" cellpadding="25" border="1" bordercolor="#dddddd">
+            <tr>
+                <td>
+                    <h2 align="center"><font color="#b30000">Donor Registration Form</font></h2>
+                    <hr color="#b30000">
+                    <br>
+
+                    <form id="regForm">
+                        <table width="100%" cellpadding="8">
+                            <tr>
+                                <td><label for="fname"><b>Full Name:</b></label></td>
+                                <td><input type="text" id="fname" name="Full_Name" size="35" required placeholder="Enter your full name"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="dob"><b>Date of Birth:</b></label></td>
+                                <td><input type="date" id="dob" name="DOB" required></td>
+                            </tr>
+                            <tr>
+                                <td><b>Gender:</b></td>
+                                <td>
+                                    <input type="radio" id="male" name="Gender" value="Male" required> <label for="male">Male</label>
+                                    <input type="radio" id="female" name="Gender" value="Female"> <label for="female">Female</label>
+                                    <input type="radio" id="other" name="Gender" value="Other"> <label for="other">Other</label>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><label for="bgroup"><b>Blood Group:</b></label></td>
+                                <td>
+                                    <select id="bgroup" name="Blood_Group" required>
+                                        <option value="">-- Select Blood Group --</option>
+                                        <option value="A+">A+</option>
+                                        <option value="A-">A-</option>
+                                        <option value="B+">B+</option>
+                                        <option value="B-">B-</option>
+                                        <option value="O+">O+</option>
+                                        <option value="O-">O-</option>
+                                        <option value="AB+">AB+</option>
+                                        <option value="AB-">AB-</option>
+                                    </select>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><label for="phone"><b>Mobile Number:</b></label></td>
+                                <td><input type="tel" id="phone" name="Phone" size="35" required placeholder="e.g., 9876543210"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="city"><b>City / Area:</b></label></td>
+                                <td><input type="text" id="city" name="City" size="35" required placeholder="Enter your city"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="last_donated"><b>Last Donation Date:</b></label></td>
+                                <td><input type="date" id="last_donated" name="Last_Donation"> <small>(Leave blank if first time)</small></td>
+                            </tr>
+                            <tr>
+                                <td colspan="2">
+                                    <input type="checkbox" id="confirm" required>
+                                    <label for="confirm">I confirm that I weigh over 50kg and have no major medical conditions.</label>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td colspan="2" align="center">
+                                    <br>
+                                    <input type="submit" value="Register Now">
+                                    &nbsp;&nbsp;
+                                    <input type="reset" value="Clear Form">
+                                </td>
+                            </tr>
+                        </table>
+                    </form>
+                </td>
+            </tr>
+        </table>
+    </main>
+    </div>
+
+    <div id="request">
+    <main>
+        <!-- Emergency Request Form -->
+        <table width="75%" align="center" bgcolor="white" cellpadding="20" border="1" bordercolor="#dddddd">
+            <tr>
+                <td>
+                    <h2><font color="#b30000">Submit an Emergency Blood Request</font></h2>
+                    <form id="reqForm">
+                        <table width="100%" cellpadding="6">
+                            <tr>
+                                <td><b>Patient Name:</b></td>
+                                <td><input type="text" name="Patient_Name" size="30" required></td>
+                                <td><b>Required Blood Group:</b></td>
+                                <td>
+                                    <select name="Required_Group" required>
+                                        <option value="A+">A+</option>
+                                        <option value="A-">A-</option>
+                                        <option value="B+">B+</option>
+                                        <option value="B-">B-</option>
+                                        <option value="O+">O+</option>
+                                        <option value="O-">O-</option>
+                                        <option value="AB+">AB+</option>
+                                        <option value="AB-">AB-</option>
+                                    </select>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><b>Hospital Name & City:</b></td>
+                                <td><input type="text" name="Hospital" size="30" required></td>
+                                <td><b>Units Needed:</b></td>
+                                <td><input type="number" name="Units" min="1" max="10" value="1" required></td>
+                            </tr>
+                            <tr>
+                                <td><b>Contact Person Phone:</b></td>
+                                <td><input type="tel" name="Contact_Phone" size="30" required></td>
+                                <td><b>Required By Date:</b></td>
+                                <td><input type="date" name="Needed_Date" required></td>
+                            </tr>
+                            <tr>
+                                <td colspan="4" align="center">
+                                    <br>
+                                    <input type="submit" value="Broadcast Blood Request">
+                                </td>
+                            </tr>
+                        </table>
+                    </form>
+                </td>
+            </tr>
+        </table>
+
+        <br><br>
+
+        <!-- Available Donors List -->
+        <table width="75%" align="center" bgcolor="white" cellpadding="20" border="1" bordercolor="#dddddd">
+            <tr>
+                <td>
+                    <h2><font color="#b30000">Active Verified Donors Directory</font></h2>
+                    <table width="100%" border="1" cellpadding="10" cellspacing="0" bordercolor="#cccccc">
+                        <tr bgcolor="#333333">
+                            <th><font color="white">Donor Name</font></th>
+                            <th><font color="white">Blood Group</font></th>
+                            <th><font color="white">City</font></th>
+                            <th><font color="white">Availability</font></th>
+                            <th><font color="white">Contact</font></th>
+                        </tr>
+                        <tr align="center">
+                            <td>Rahul Sharma</td>
+                            <td><b>O+</b></td>
+                            <td>Pune</td>
+                            <td><font color="green"><b>Available</b></font></td>
+                            <td><a href="tel:+919800000001">Call Donor</a></td>
+                        </tr>
+                        <tr align="center" bgcolor="#f9f9f9">
+                            <td>Sneha Patil</td>
+                            <td><b>A-</b></td>
+                            <td>Mumbai</td>
+                            <td><font color="green"><b>Available</b></font></td>
+                            <td><a href="tel:+919800000002">Call Donor</a></td>
+                        </tr>
+                        <tr align="center">
+                            <td>Amit Deshmukh</td>
+                            <td><b>O-</b></td>
+                            <td>Pune</td>
+                            <td><font color="green"><b>Available</b></font></td>
+                            <td><a href="tel:+919800000003">Call Donor</a></td>
+                        </tr>
+                        <tr align="center" bgcolor="#f9f9f9">
+                            <td>Priya Kulkarni</td>
+                            <td><b>B+</b></td>
+                            <td>Nagpur</td>
+                            <td><font color="red">Donated Recently</font></td>
+                            <td>Unavailable</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+</main>
+    </div>
+
+    <br><br>
+    <section>
+        <table width="85%" align="center" bgcolor="white" cellpadding="20" border="1" bordercolor="#dddddd">
+            <tr>
+                <td>
+                    <h2 align="center"><font color="#b30000">Project Team &amp; Credits</font></h2>
+                    <p align="center">Developed by First Year Information Technology (IT) Students:</p>
+                    
+                    <table width="100%" border="1" cellpadding="10" cellspacing="0" bordercolor="#cccccc">
+                        <tr bgcolor="#b30000">
+                            <th><font color="white">Sr. No.</font></th>
+                            <th><font color="white">Student Name</font></th>
+                            <th><font color="white">Roll No.</font></th>
+                            <th><font color="white">Role / Contribution</font></th>
+                        </tr>
+                        <tr align="center">
+                            <td>1</td>
+                            <td><b>PRANAV GHANWAT</b></td>
+                            <td>IT1240</td>
+                            <td>Home Page &amp; Donor Registration Form</td>
+                        </tr>
+                        <tr align="center" bgcolor="#f9f9f9">
+                            <td>2</td>
+                            <td><b>PRANIT JADHAV</b></td>
+                            <td>IT1241</td>
+                            <td>Emergency Request Form</td>
+                        </tr>
+                        <tr align="center">
+                            <td>3</td>
+                            <td><b>PRASAD BAGUL</b></td>
+                            <td>IT1242</td>
+                            <td>Donor Directory</td>
+                        </tr>
+                    </table>
+
+                    <br>
+                    <p align="center"><b>Department of Information Technology</b></p>
+                </td>
+            </tr>
+        </table>
+    </section>
+    <br><br>
+    <footer>
+        <table width="100%" bgcolor="#333333" cellpadding="10">
+            <tr>
+                <td align="center">
+                    <font color="white" size="2">&copy; 2026 LifeSaver Blood Bank | Emergency Helpline: 104 / 1910</font>
+                </td>
+            </tr>
+        </table>
+    </footer>
+
+<script>
+// Demo only: show a message on the page instead of opening an email app
+function show(form, text, color) {
+    var box = form.querySelector(".msg");
+    if (!box) {
+        box = document.createElement("h3");
+        box.className = "msg";
+        box.style.textAlign = "center";
+        form.appendChild(box);
+    }
+    box.style.color = color;
+    box.textContent = text;
+}
+document.getElementById("regForm").onsubmit = function (e) {
+    e.preventDefault();
+    var dob = new Date(document.getElementById("dob").value);
+    var today = new Date();
+    var age = today.getFullYear() - dob.getFullYear();
+    var m = today.getMonth() - dob.getMonth();
+    if (m < 0 || (m === 0 && today.getDate() < dob.getDate())) age--;
+    if (age < 18 || age > 65) {
+        show(this, "Donors must be between 18 and 65 years old.", "red");
+        return;
+    }
+    var last = document.getElementById("last_donated").value;
+    if (last && new Date(last) > today) {
+        show(this, "Last donation date cannot be in the future.", "red");
+        return;
+    }
+    show(this, "✅ Registration successfully completed!", "green");
+    this.reset();
+};
+document.getElementById("reqForm").onsubmit = function (e) {
+    e.preventDefault();
+    show(this, "✅ Request sent successfully! (Demo only)", "green");
+    this.reset();
+};
+function showPage() {
+    var id = location.hash.slice(1);
+    if (id !== "register" && id !== "request") id = "home";
+    ["home", "register", "request"].forEach(function (p) {
+        document.getElementById(p).style.display = p === id ? "block" : "none";
+    });
+    window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", showPage);
+showPage();
+
+</script>
+</body>
+</html>
